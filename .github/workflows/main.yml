@@ -36,6 +36,10 @@ jobs:
     # Only run this job on a push to the main branch, not on pull requests
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     
+    permissions:
+      contents: read
+      packages: write
+    
     steps:
     - name: Checkout repository
       uses: actions/checkout@v3
